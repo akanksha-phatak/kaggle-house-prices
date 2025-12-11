@@ -1,0 +1,3 @@
+RMSE_log: 0.16213
+RMSE_original: 31176.64
+R2: 0.8733

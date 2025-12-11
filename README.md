@@ -1,21 +1,17 @@
-# 🏠 House Prices Prediction – Machine Learning Project
 
 This project is based on the Kaggle competition
-**"House Prices – Advanced Regression Techniques"**.
+**"🏠House Prices – Advanced Regression Techniques"**.
 
-## Objective
-To predict house prices using regression models based on property features.
+# House Prices – Regression Project
 
-## Key Steps
-- Data Cleaning & Missing Value Handling
-- Feature Engineering & One-Hot Encoding
-- Log Transformation of Target
-- Model Training (Linear Regression, Random Forest)
-- Evaluation using RMSE
-- Kaggle Submission
+## Quick results
+- Validation RMSE (log target): 0.16213
+- Validation RMSE (original): 31176.64
+- 5-fold CV RMSE mean: 0.15699
 
-## Final Model
-Random Forest Regressor  
-Kaggle Score: ~ 0.14498
-
-This project demonstrates a complete end-to-end regression pipeline using Python and scikit-learn.
+## Files
+- `notebooks/house_prices_eda_and_model.ipynb` — notebook with full pipeline
+- `images/` — saved plots (saleprice_original.png, saleprice_log.png, correlation_heatmap.png, pred_vs_actual.png, feature_importances.png)
+- `models/house_rf_final.joblib` — saved RandomForestRegressor model
+- `submissions/house_price_submission.csv` — final predictions
+- `requirements.txt` — dependencies
